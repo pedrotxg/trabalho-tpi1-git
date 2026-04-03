@@ -21,4 +21,5 @@ public class Calculadora {
         calc.calcular( "", 0, 0 );
     }
 }
-
+// SUBINDO ARQUIVO PARA A BRANCH "oresgate"
+// SUBINDO ARQUIVO PARA A BRANCH "oresgate"
